@@ -131,11 +131,11 @@ export default function Home() {
                 Little Box Foundation was born from a personal moment of reflection a time when I felt buried by burdens and unaware of the quiet beauty and impact around me. My mental space felt heavy, not because I lacked strength, but because I kept pouring from an empty cup.
               </p>
               <p className="text-gray-700 leading-relaxed mb-6">
-                It was only when I reached out to fill someone else's cup that I realized mine began to refill too. This simple truth that healing flows through giving became the heartbeat of our mission.
+                It was only when I reached out to fill someone else&apos;s cup that I realized mine began to refill too. This simple truth that healing flows through giving became the heartbeat of our mission.
               </p>
               <div className="bg-white p-6 rounded-lg shadow-sm border-l-4 border-[#8B4513]">
                 <p className="text-gray-700 italic">
-                  "We don't just treat mental health; we elevate lives through presence, compassion, and consistent outreach. Our work is rooted in the belief that dignity begins with being seen, heard, and supported."
+                  &quot;We don&apos;t just treat mental health; we elevate lives through presence, compassion, and consistent outreach. Our work is rooted in the belief that dignity begins with being seen, heard, and supported.&quot;
                 </p>
               </div>
             </div>
@@ -185,7 +185,7 @@ export default function Home() {
                 </svg>
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Community Outreach</h3>
-              <p className="text-gray-600">Visiting children's homes, care centers, and hospitals to offer emotional support, mentorship, and companionship.</p>
+              <p className="text-gray-600">Visiting children&apos;s homes, care centers, and hospitals to offer emotional support, mentorship, and companionship.</p>
             </div>
 
             {/* Feeding Programs */}
